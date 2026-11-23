@@ -10,21 +10,24 @@ public class MenuGeometria {
         System.out.println("inserire misure");
         int base = tastiera.nextInt();
         int altezza = tastiera.nextInt();
+        double area = (double) base * altezza;
+        double areaTriangolo =(double) (base*altezza)/2;
         switch (scelta) {
             case 1:
                 scelta = 1;
-                System.out.println("area rettangolo: " + (base*altezza) + " cmq");
+                System.out.printf("area rettangolo: %.2f cmq\n", area);
                 break;
             case 2:
                 scelta = 2;
                 System.out.println("perimetro rettangolo: " + (base*2 + altezza*2) + " cm");
+                break;
             case 3:
                 scelta = 3;
-                System.out.println("area triangolo rettangolo: " + (base*altezza)/2 + " cmq");
+                System.out.printf("area triangolo rettangolo: %.2f cmq\n ", areaTriangolo);
             default:
                 break;
         }
-
+        tastiera.close();
 
     }
 }
