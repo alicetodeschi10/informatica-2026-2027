@@ -6,6 +6,7 @@ public class ControlloAnnoNascita {
         Scanner tastiera = new Scanner (System.in);
         int annoNascita;
         int contatore = 0;
+        System.out.println("inserire anno di nascita");
         do{
             annoNascita = tastiera.nextInt();
             if (annoNascita<1920 || annoNascita>2026){
